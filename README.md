@@ -37,7 +37,7 @@ A console-based banking system written in C++ with an object-oriented design. It
 | `clsString.h`, `clsDate.h`, `clsUtil.h`, `clsInputValidate.h` | Helper libraries (strings, dates, utilities, input validation) |
 | `clsScreen.h` | Base class for all screens (header and shared layout) |
 | `cls*Screen.h` | One class per screen (login, main menu, clients, transactions, users, currency, login register) |
-| `GlobalCurrentUser.h`, `InterfaceCommunication.h` | Current session user and shared interface helpers |
+| `Global.h`, `InterfaceCommunication.h` | Current session user and shared interface helpers |
 | `Clients.txt`, `Users.txt`, `Currencies.txt`, `TransferLog.txt`, `LoginRegister.txt` | Data files |
 
 ## Build and run
