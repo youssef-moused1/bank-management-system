@@ -1,0 +1,9 @@
+Khaili#//#Ahmed#//#client1@example.com#//#01000001000#//#A102#//#1234#//#8748.000000
+Adli#//#Haddad#//#client2@example.com#//#01000001001#//#A103#//#1234#//#555.000000
+Jamil#//#Adli#//#client3@example.com#//#01000001002#//#A104#//#1212#//#8912.000000
+Lina#//#Loay#//#client4@example.com#//#01000001003#//#A07#//#125#//#373.000000
+Mazem#//#Kareem#//#client5@example.com#//#01000001004#//#A106#//#3456#//#8002.000000
+Lama#//#Karmi#//#client6@example.com#//#01000001005#//#A107#//#1233#//#1234.000000
+Gandi#//#Omran#//#client7@example.com#//#01000001006#//#A108#//#6663#//#7000.000000
+Hamed#//#Abbas#//#client8@example.com#//#01000001007#//#A109#//#6655#//#5000.000000
+Hilal#//#Mazzzzin#//#client9@example.com#//#01000001008#//#A110#//#0202#//#6000.000000
